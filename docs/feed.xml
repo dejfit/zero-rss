@@ -5,8 +5,20 @@
 <link>https://zero.pl/najnowsze</link>
 <description>Najnowsze artykuly z Zero.pl (nieoficjalny kanal RSS)</description>
 <language>pl</language>
-<lastBuildDate>Sat, 05 Dec 2026 20:32:00 +0100</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 02:11:25 +0100</lastBuildDate>
 <atom:link rel="self" type="application/rss+xml" href="https://dejfit.github.io/zero-rss/feed.xml"/>
+<item>
+<title>Egzekucja kilka minut po decyzji sądu. Pierwsza taka od 81 lat</title>
+<link>https://zero.pl/news/usa-egzekucja-kilka-minut-po-decyzji-sadu-pierwsza-taka-od-81-lat</link>
+<guid isPermaLink="true">https://zero.pl/news/usa-egzekucja-kilka-minut-po-decyzji-sadu-pierwsza-taka-od-81-lat</guid>
+<pubDate>Sat, 05 Dec 2026 21:50:00 +0100</pubDate>
+</item>
+<item>
+<title>Tragedia na gali GROMDA 27. Przesłuchano pierwszych świadków, będzie sekcja zwłok</title>
+<link>https://zero.pl/news/tragedia-na-gali-gromda-27-przesluchano-pierwszych-swiadkow-bedzie-sekcja-zwlok</link>
+<guid isPermaLink="true">https://zero.pl/news/tragedia-na-gali-gromda-27-przesluchano-pierwszych-swiadkow-bedzie-sekcja-zwlok</guid>
+<pubDate>Sat, 05 Dec 2026 21:15:00 +0100</pubDate>
+</item>
 <item>
 <title>Koniec marzeń o mundialu. To mógł być historyczny wieczór</title>
 <link>https://zero.pl/news/irlandia-polska-koniec-marzen-o-mundialu-to-mogl-byc-historyczny-wieczor</link>
@@ -894,18 +906,6 @@
 <link>https://zero.pl/news/wjechal-hulajnoga-na-boisko-jest-decyzja-sledczych</link>
 <guid isPermaLink="true">https://zero.pl/news/wjechal-hulajnoga-na-boisko-jest-decyzja-sledczych</guid>
 <pubDate>Mon, 30 Nov 2026 14:58:00 +0100</pubDate>
-</item>
-<item>
-<title>MSZ nie wiedziało o rozmowie Nawrockiego z Trumpem. „PR-owa rozgrywka”</title>
-<link>https://zero.pl/news/rozmowa-nawrockiego-z-trumpem-ekspert-prezydent-chcial-pokazac-jedno</link>
-<guid isPermaLink="true">https://zero.pl/news/rozmowa-nawrockiego-z-trumpem-ekspert-prezydent-chcial-pokazac-jedno</guid>
-<pubDate>Mon, 30 Nov 2026 14:50:00 +0100</pubDate>
-</item>
-<item>
-<title>Apple wprowadzi limity na funkcje AI. Nikogo nie powinno to dziwić</title>
-<link>https://zero.pl/news/apple-wprowadzi-limity-na-funkcje-ai-nikogo-nie-powinno-to-dziwic</link>
-<guid isPermaLink="true">https://zero.pl/news/apple-wprowadzi-limity-na-funkcje-ai-nikogo-nie-powinno-to-dziwic</guid>
-<pubDate>Mon, 30 Nov 2026 14:08:00 +0100</pubDate>
 </item>
 </channel>
 </rss>
