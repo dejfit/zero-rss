@@ -5,8 +5,32 @@
 <link>https://zero.pl/najnowsze</link>
 <description>Najnowsze artykuly z Zero.pl (nieoficjalny kanal RSS)</description>
 <language>pl</language>
-<lastBuildDate>Fri, 25 Dec 2026 01:53:42 +0100</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 08:14:10 +0100</lastBuildDate>
 <atom:link rel="self" type="application/rss+xml" href="https://dejfit.github.io/zero-rss/feed.xml"/>
+<item>
+<title>Kraków zmaga się ze skutkami cyberataku. Ograniczenia w miejskiej aplikacji</title>
+<link>https://zero.pl/news/krakow-zmaga-sie-ze-skutkami-cyberataku-ograniczenia-w-miejskiej-aplikacji</link>
+<guid isPermaLink="true">https://zero.pl/news/krakow-zmaga-sie-ze-skutkami-cyberataku-ograniczenia-w-miejskiej-aplikacji</guid>
+<pubDate>Fri, 25 Dec 2026 07:59:00 +0100</pubDate>
+</item>
+<item>
+<title>Ostre słowa Trumpa w Boże Narodzenie, apel o pokój z Watykanu. Podsumowanie nocy</title>
+<link>https://zero.pl/news/ostre-slowa-trumpa-w-boze-narodzenie-apel-o-pokoj-z-watykanu-podsumowanie-nocy</link>
+<guid isPermaLink="true">https://zero.pl/news/ostre-slowa-trumpa-w-boze-narodzenie-apel-o-pokoj-z-watykanu-podsumowanie-nocy</guid>
+<pubDate>Fri, 25 Dec 2026 07:02:00 +0100</pubDate>
+</item>
+<item>
+<title>Nicolas Flamel i kamień filozoficzny. Prawdziwa historia bohatera „Harry’ego Pottera”</title>
+<link>https://zero.pl/news/nicolas-flamel-i-kamien-filozoficzny-prawdziwa-historia-bohatera-harryego-pottera</link>
+<guid isPermaLink="true">https://zero.pl/news/nicolas-flamel-i-kamien-filozoficzny-prawdziwa-historia-bohatera-harryego-pottera</guid>
+<pubDate>Fri, 25 Dec 2026 06:01:00 +0100</pubDate>
+</item>
+<item>
+<title>„Nie przypilnowaliśmy naszej ziemi”. Góralka i pisarka o tym, co stało się z Podhalem</title>
+<link>https://zero.pl/news/beata-sabala-zielinska-o-goralach-pazernosc-stereotypy-i-betonoza-w-zakopanem</link>
+<guid isPermaLink="true">https://zero.pl/news/beata-sabala-zielinska-o-goralach-pazernosc-stereotypy-i-betonoza-w-zakopanem</guid>
+<pubDate>Fri, 25 Dec 2026 05:59:00 +0100</pubDate>
+</item>
 <item>
 <title>Ta gra jest dla mnie jak „Kevin sam w domu”. Mogę w nią grać w każde święta</title>
 <link>https://zero.pl/news/elfy-puchate-foczki-i-zle-imperium-ta-gra-jest-dla-mnie-jak-kevin-sam-w-domu</link>
@@ -882,30 +906,6 @@
 <link>https://zero.pl/news/nvidia-wstrzymuje-legalne-dostawy-ukladow-ai-do-chin-chinskie-firmy-maja-problem</link>
 <guid isPermaLink="true">https://zero.pl/news/nvidia-wstrzymuje-legalne-dostawy-ukladow-ai-do-chin-chinskie-firmy-maja-problem</guid>
 <pubDate>Sun, 20 Dec 2026 12:27:00 +0100</pubDate>
-</item>
-<item>
-<title>Tarantino ma rację. Starzy aktorzy byli ciekawsi, a stare kino lepsze</title>
-<link>https://zero.pl/news/stare-kino-kontra-wspolczesne-hollywood-quentin-tarantino-o-aktorach-i-autentycznosci-w-filmach</link>
-<guid isPermaLink="true">https://zero.pl/news/stare-kino-kontra-wspolczesne-hollywood-quentin-tarantino-o-aktorach-i-autentycznosci-w-filmach</guid>
-<pubDate>Sun, 20 Dec 2026 11:59:00 +0100</pubDate>
-</item>
-<item>
-<title>Rosyjskie drony na terytorium NATO. Polacy oceniają reakcję Sojuszu</title>
-<link>https://zero.pl/news/rosyjskie-drony-wlatuja-na-teren-nato-polacy-w-sondazu-ocenili-reakcje-sojuszu</link>
-<guid isPermaLink="true">https://zero.pl/news/rosyjskie-drony-wlatuja-na-teren-nato-polacy-w-sondazu-ocenili-reakcje-sojuszu</guid>
-<pubDate>Sun, 20 Dec 2026 11:35:00 +0100</pubDate>
-</item>
-<item>
-<title>Putin buduje cyfrową twierdzę. Europa może gorzko pożałować, jeśli mu się uda</title>
-<link>https://zero.pl/news/cyfrowa-suwerennosc-rosji-jak-kreml-i-fsb-odcinaja-kraj-od-amerykanskiego-internetu-opinia</link>
-<guid isPermaLink="true">https://zero.pl/news/cyfrowa-suwerennosc-rosji-jak-kreml-i-fsb-odcinaja-kraj-od-amerykanskiego-internetu-opinia</guid>
-<pubDate>Sun, 20 Dec 2026 11:07:00 +0100</pubDate>
-</item>
-<item>
-<title>Powstrzymywanie nieuchronnego [Magazyn Zero #5]</title>
-<link>https://zero.pl/news/powstrzymywanie-nieuchronnego-magazyn-zero-5</link>
-<guid isPermaLink="true">https://zero.pl/news/powstrzymywanie-nieuchronnego-magazyn-zero-5</guid>
-<pubDate>Sun, 20 Dec 2026 11:02:00 +0100</pubDate>
 </item>
 </channel>
 </rss>
