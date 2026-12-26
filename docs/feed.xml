@@ -5,8 +5,20 @@
 <link>https://zero.pl/najnowsze</link>
 <description>Najnowsze artykuly z Zero.pl (nieoficjalny kanal RSS)</description>
 <language>pl</language>
-<lastBuildDate>Fri, 25 Dec 2026 21:15:43 +0100</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:03:25 +0100</lastBuildDate>
 <atom:link rel="self" type="application/rss+xml" href="https://dejfit.github.io/zero-rss/feed.xml"/>
+<item>
+<title>Rosyjski samolot wojskowy mógł naruszyć przestrzeń powietrzną Finlandii</title>
+<link>https://zero.pl/news/rosyjski-samolot-wojskowy-mogl-naruszyc-przestrzen-powietrzna-finlandii</link>
+<guid isPermaLink="true">https://zero.pl/news/rosyjski-samolot-wojskowy-mogl-naruszyc-przestrzen-powietrzna-finlandii</guid>
+<pubDate>Fri, 25 Dec 2026 22:05:00 +0100</pubDate>
+</item>
+<item>
+<title>„Rosja rozpadnie się za mojego życia”. Wiktor Suworow w rozmowie z Arletą Bojke</title>
+<link>https://zero.pl/news/rosja-rozpadnie-sie-za-mojego-zycia-wiktor-suworow-w-rozmowie-z-arleta-bojke</link>
+<guid isPermaLink="true">https://zero.pl/news/rosja-rozpadnie-sie-za-mojego-zycia-wiktor-suworow-w-rozmowie-z-arleta-bojke</guid>
+<pubDate>Fri, 25 Dec 2026 21:39:00 +0100</pubDate>
+</item>
 <item>
 <title>„Last Christmas” po raz trzeci na szczycie listy przebojów w Wielkiej Brytanii</title>
 <link>https://zero.pl/news/last-christmas-po-raz-trzeci-na-szczycie-listy-przebojow-w-wielkiej-brytanii</link>
@@ -894,18 +906,6 @@
 <link>https://zero.pl/news/xtb-young-juz-w-polsce-rodzice-beda-mogli-uczyc-dzieci-finansow-w-praktyce</link>
 <guid isPermaLink="true">https://zero.pl/news/xtb-young-juz-w-polsce-rodzice-beda-mogli-uczyc-dzieci-finansow-w-praktyce</guid>
 <pubDate>Mon, 21 Dec 2026 13:18:00 +0100</pubDate>
-</item>
-<item>
-<title>Tragiczna śmierć nastolatek w escape roomie. Sąd wydał wyrok</title>
-<link>https://zero.pl/news/koszalin-pozar-w-escape-roomie-jest-wyrok-sadu</link>
-<guid isPermaLink="true">https://zero.pl/news/koszalin-pozar-w-escape-roomie-jest-wyrok-sadu</guid>
-<pubDate>Mon, 21 Dec 2026 12:29:00 +0100</pubDate>
-</item>
-<item>
-<title>Byli w NSDAP, jeden służył w Wehrmachcie. Niemiecki tabloid o krewnych Trumpa</title>
-<link>https://zero.pl/news/niemiecki-bild-krewni-trumpa-w-nsdap-i-wehrmachcie-nowe-ustalenia</link>
-<guid isPermaLink="true">https://zero.pl/news/niemiecki-bild-krewni-trumpa-w-nsdap-i-wehrmachcie-nowe-ustalenia</guid>
-<pubDate>Mon, 21 Dec 2026 11:56:00 +0100</pubDate>
 </item>
 </channel>
 </rss>
