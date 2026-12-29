@@ -5,8 +5,20 @@
 <link>https://zero.pl/najnowsze</link>
 <description>Najnowsze artykuly z Zero.pl (nieoficjalny kanal RSS)</description>
 <language>pl</language>
-<lastBuildDate>Mon, 28 Dec 2026 21:44:53 +0100</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 04:15:47 +0100</lastBuildDate>
 <atom:link rel="self" type="application/rss+xml" href="https://dejfit.github.io/zero-rss/feed.xml"/>
+<item>
+<title>„To ostatnia rzecz, jakiej teraz potrzebujemy”. Chcą zatrzymać ataki na Kubę</title>
+<link>https://zero.pl/news/demokraci-chca-uchwaly-blokujacej-ataki-na-kube-w-tle-spor-z-bialym-domem</link>
+<guid isPermaLink="true">https://zero.pl/news/demokraci-chca-uchwaly-blokujacej-ataki-na-kube-w-tle-spor-z-bialym-domem</guid>
+<pubDate>Mon, 28 Dec 2026 21:57:00 +0100</pubDate>
+</item>
+<item>
+<title>Samorząd lekarski przeciw nowym limitom. Zapowiada skargi do TK i Brukseli</title>
+<link>https://zero.pl/news/limity-wynagrodzen-i-pracy-lekarzy-nrl-chce-skargi-do-tk-rpo-i-komisji-europejskiej</link>
+<guid isPermaLink="true">https://zero.pl/news/limity-wynagrodzen-i-pracy-lekarzy-nrl-chce-skargi-do-tk-rpo-i-komisji-europejskiej</guid>
+<pubDate>Mon, 28 Dec 2026 21:46:00 +0100</pubDate>
+</item>
 <item>
 <title>USA ostrzegły Kubę przed atakiem. Politycy grzmią po uderzeniu</title>
 <link>https://zero.pl/news/usa-ostrzegly-kube-przed-atakiem-na-drony-i-rakiety-kuba-zrywa-stosunki-dyplomatyczne</link>
@@ -894,18 +906,6 @@
 <link>https://zero.pl/news/protest-przed-trybunalem-konstytucyjnym-jaroslaw-kaczynski-krytykuje-rzad</link>
 <guid isPermaLink="true">https://zero.pl/news/protest-przed-trybunalem-konstytucyjnym-jaroslaw-kaczynski-krytykuje-rzad</guid>
 <pubDate>Wed, 23 Dec 2026 20:57:00 +0100</pubDate>
-</item>
-<item>
-<title>Papież Leon XIV rozmawiał z Zełenskim. Jednym z tematów był świąteczny rozejm</title>
-<link>https://zero.pl/news/papiez-leon-xiv-rozmawial-z-zelenskim-jednym-z-tematow-byl-swiateczny-rozejm</link>
-<guid isPermaLink="true">https://zero.pl/news/papiez-leon-xiv-rozmawial-z-zelenskim-jednym-z-tematow-byl-swiateczny-rozejm</guid>
-<pubDate>Wed, 23 Dec 2026 20:35:00 +0100</pubDate>
-</item>
-<item>
-<title>Nawet 30 cm świeżego śniegu w Boże Narodzenie. IMGW wydał ostrzeżenia</title>
-<link>https://zero.pl/news/nawet-30-cm-swiezego-sniegu-w-boze-narodzenie-imgw-wydal-ostrzezenia</link>
-<guid isPermaLink="true">https://zero.pl/news/nawet-30-cm-swiezego-sniegu-w-boze-narodzenie-imgw-wydal-ostrzezenia</guid>
-<pubDate>Wed, 23 Dec 2026 20:34:00 +0100</pubDate>
 </item>
 </channel>
 </rss>
