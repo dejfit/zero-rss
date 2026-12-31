@@ -5,8 +5,32 @@
 <link>https://zero.pl/najnowsze</link>
 <description>Najnowsze artykuly z Zero.pl (nieoficjalny kanal RSS)</description>
 <language>pl</language>
-<lastBuildDate>Wed, 30 Dec 2026 20:35:59 +0100</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 01:38:43 +0100</lastBuildDate>
 <atom:link rel="self" type="application/rss+xml" href="https://dejfit.github.io/zero-rss/feed.xml"/>
+<item>
+<title>Z kim Polacy chcieliby spędzić sylwestra? Pierwsze miejsca zaskakują</title>
+<link>https://zero.pl/news/sondaz-cbos-z-kim-polacy-chcieliby-spedzic-sylwestra-nawrocki-liderem</link>
+<guid isPermaLink="true">https://zero.pl/news/sondaz-cbos-z-kim-polacy-chcieliby-spedzic-sylwestra-nawrocki-liderem</guid>
+<pubDate>Wed, 30 Dec 2026 21:38:00 +0100</pubDate>
+</item>
+<item>
+<title>Sztuczna inteligencja zastępuje przyjaciół. Przegalińska o zagrożeniach związanych z AI</title>
+<link>https://zero.pl/news/godzina-zero-aleksandra-przegalinska-o-sztucznej-inteligencji-i-zagrozeniach-zwiazanych-z-ai</link>
+<guid isPermaLink="true">https://zero.pl/news/godzina-zero-aleksandra-przegalinska-o-sztucznej-inteligencji-i-zagrozeniach-zwiazanych-z-ai</guid>
+<pubDate>Wed, 30 Dec 2026 21:31:00 +0100</pubDate>
+</item>
+<item>
+<title>Basen i woda gazowana z kranu. Stanowski odwiedził budowę domu Michała Wiśniewskiego</title>
+<link>https://zero.pl/news/stan-surowy-basen-i-woda-gazowana-z-kranu-stanowski-odwiedzil-budowe-domu-michala-wisniewskiego</link>
+<guid isPermaLink="true">https://zero.pl/news/stan-surowy-basen-i-woda-gazowana-z-kranu-stanowski-odwiedzil-budowe-domu-michala-wisniewskiego</guid>
+<pubDate>Wed, 30 Dec 2026 21:08:00 +0100</pubDate>
+</item>
+<item>
+<title>„Wśród nocnej ciszy” bije rekordy. Serial zdominował końcówkę 2026 r.</title>
+<link>https://zero.pl/news/wsrod-nocnej-ciszy-na-podstawie-zbrodni-polanieckiej-bije-rekordy-analiza-imm</link>
+<guid isPermaLink="true">https://zero.pl/news/wsrod-nocnej-ciszy-na-podstawie-zbrodni-polanieckiej-bije-rekordy-analiza-imm</guid>
+<pubDate>Wed, 30 Dec 2026 20:56:00 +0100</pubDate>
+</item>
 <item>
 <title>Cieszyński komentuje ustalenia Zero.pl ws. Szpitala Południowego. „Zakulisowe wpływy”</title>
 <link>https://zero.pl/news/afera-w-szpitalu-poludniowym-janusz-cieszynski-komentuje-wyniki-kontroli</link>
@@ -882,30 +906,6 @@
 <link>https://zero.pl/news/dlugie-weekendy-i-urlopy-2027-nawet-47-dni-wolnego-z-20-dni-urlopu</link>
 <guid isPermaLink="true">https://zero.pl/news/dlugie-weekendy-i-urlopy-2027-nawet-47-dni-wolnego-z-20-dni-urlopu</guid>
 <pubDate>Sat, 26 Dec 2026 15:01:00 +0100</pubDate>
-</item>
-<item>
-<title>Kolejny rosyjski samolot przechwycony. Akcja pary myśliwców z Malborka</title>
-<link>https://zero.pl/news/kolejny-rosyjski-samolot-przechwycony-akcja-pary-mysliwcow-z-malborka</link>
-<guid isPermaLink="true">https://zero.pl/news/kolejny-rosyjski-samolot-przechwycony-akcja-pary-mysliwcow-z-malborka</guid>
-<pubDate>Sat, 26 Dec 2026 14:14:00 +0100</pubDate>
-</item>
-<item>
-<title>Polacy są „za” czy „przeciw”? Nowy sondaż o polexicie</title>
-<link>https://zero.pl/news/nowy-sondaz-o-polexicie-polacy-sa-za-czy-przeciw</link>
-<guid isPermaLink="true">https://zero.pl/news/nowy-sondaz-o-polexicie-polacy-sa-za-czy-przeciw</guid>
-<pubDate>Sat, 26 Dec 2026 13:47:00 +0100</pubDate>
-</item>
-<item>
-<title>Expecto Bojkotum. Nasze wrażenia po dwóch odcinkach „Harry’ego Pottera”</title>
-<link>https://zero.pl/news/serial-harry-potter-od-hbo-wystawny-i-efektowny-ale-czy-potrzebny</link>
-<guid isPermaLink="true">https://zero.pl/news/serial-harry-potter-od-hbo-wystawny-i-efektowny-ale-czy-potrzebny</guid>
-<pubDate>Sat, 26 Dec 2026 13:22:00 +0100</pubDate>
-</item>
-<item>
-<title>Zgubili się na Babiej Górze. Pomogli polscy i słowaccy ratownicy</title>
-<link>https://zero.pl/news/zgubili-sie-na-babiej-gorze-pomogli-polscy-i-slowaccy-ratownicy</link>
-<guid isPermaLink="true">https://zero.pl/news/zgubili-sie-na-babiej-gorze-pomogli-polscy-i-slowaccy-ratownicy</guid>
-<pubDate>Sat, 26 Dec 2026 12:55:00 +0100</pubDate>
 </item>
 </channel>
 </rss>
